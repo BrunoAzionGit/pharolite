@@ -47,3 +47,7 @@ Nada sai da máquina, exceto a consulta de versões acima, e só quando você cl
 ## Autor
 
 Bruno Paixao · [github.com/BrunoAzionGit](https://github.com/BrunoAzionGit)
+
+## Licença
+
+[MIT](LICENSE)
